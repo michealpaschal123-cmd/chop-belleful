@@ -1,0 +1,3 @@
+import { supabase } from '../lib/supabase.js';
+export async function getMenuCategories(){const {data,error}=await supabase.from('menu_categories').select('id,name,slug,description,image_url,sort_order').eq('is_active',true).order('sort_order');if(error)throw error;return data;}
+export async function getAvailableMenuItems(categoryId=null){let query=supabase.from('menu_items').select('id,category_id,name,slug,description,image_url,price_naira,is_featured,is_reward_eligible,preparation_minutes').eq('is_available',true).order('name');if(categoryId)query=query.eq('category_id',categoryId);const {data,error}=await query;if(error)throw error;return data;}
