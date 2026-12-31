@@ -6,6 +6,15 @@ Mobile-first food ordering app for Chop Belleful Kitchen, Owerri, Nigeria.
 
 Install dependencies with `npm install`, then run `npm run dev`.
 
-Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in the deployment environment. Never add a Supabase service-role key to frontend code.
+The Supabase browser client is configured in `src/lib/supabase.js` using the project's public anon key. Never add a Supabase service-role key to frontend code.
 
-Build with `npm run build`. Netlify publishes the `dist` directory.
+## Build and deployment
+
+Build with `npm run build`. The production build is written to `dist`.
+
+Cloudflare Pages is connected to the `main` branch of this repository and uses:
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Root directory: `/`
+
+Pushes to `main` trigger production deployments automatically.
