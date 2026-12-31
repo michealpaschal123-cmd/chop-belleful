@@ -18,3 +18,5 @@ Cloudflare Pages is connected to the `main` branch of this repository and uses:
 - Root directory: `/`
 
 Pushes to `main` trigger production deployments automatically.
+
+Cloudflare Pages deployment is enabled for every commit on main.
