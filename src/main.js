@@ -1,3 +1,4 @@
+import './style.css';
 import { supabase } from './lib/supabase.js';
 const root=document.querySelector('#app');
 let user=null,items=[],cats=[],cart=new Map(),admin=false;
