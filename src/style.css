@@ -326,3 +326,46 @@ textarea{min-height:110px;resize:vertical}
 @media(max-width:760px){.customer-heading{align-items:flex-start;flex-direction:column}.customer-heading .cta{width:100%;justify-content:center}.customer-tools{align-items:stretch;flex-direction:column}.customer-tools input{width:100%}.customer-row{grid-template-columns:1fr;gap:12px}.customer-preference{padding-top:10px;border-top:1px solid rgba(74,9,8,.1)}}
 
 @media(max-width:760px){.mobile-dock:has(.owner-dock){justify-content:space-between;gap:0;padding-left:3px;padding-right:3px}.mobile-dock .owner-dock{display:flex;flex:1;min-width:0;color:#f8e9d2;font-weight:800}.mobile-dock .owner-dock span{color:#e9a82d}.mobile-dock:has(.owner-dock) a,.mobile-dock:has(.owner-dock) button{font-size:9px}.mobile-dock:has(.owner-dock) a span,.mobile-dock:has(.owner-dock) button span{font-size:18px}}
+
+
+/* Owner order filters and mobile-safe controls */
+.owner-orders-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px}
+.owner-orders-heading h2{margin:6px 0}
+.owner-orders-heading p{margin:0;color:#756961;font-size:13px}
+.owner-orders-total{white-space:nowrap;color:#7a241c;font-weight:800;font-size:12px}
+.order-filter-tabs{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 20px}
+.order-filter-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 15px;border:1px solid #d9b66d;border-radius:12px;background:#fff8e9;color:#4a0908;font-weight:800}
+.order-filter-tabs button b{display:inline-grid;place-items:center;min-width:23px;height:23px;padding:0 6px;border-radius:20px;background:#4a0908;color:#fff7ed;font-size:11px}
+.order-filter-tabs button.active{background:#4a0908;color:#fff7ed;border-color:#4a0908}
+.order-filter-tabs button.active b{background:#e9a82d;color:#4a0908}
+.owner-orders-list{display:grid;gap:12px}
+.owner-order-card[hidden]{display:none!important}
+.owner-order-card{min-width:0}
+.owner-order-card>small{display:block;margin:8px 0;color:#756961}
+.owner-order-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.owner-order-status{display:inline-flex;padding:6px 10px;border-radius:30px;background:#f4ead8;color:#4a0908;font-size:11px;font-weight:900;text-transform:capitalize}
+.owner-order-customer{margin:10px 0 5px}
+.owner-order-customer strong{float:none;color:#4a0908}
+.owner-order-controls{display:flex;align-items:flex-end;gap:10px;margin-top:14px}
+.owner-status-label{flex:1;min-width:0;margin:0}
+.owner-status-label select{margin-top:6px;min-height:46px}
+.owner-save-status{min-height:46px;padding:10px 16px;border:1px solid #4a0908;border-radius:11px;background:#4a0908;color:#fff7ed;font-weight:850;white-space:nowrap}
+.owner-save-status:hover{background:#e9a82d;color:#4a0908}
+@media(max-width:760px){
+ .owner-orders-heading{align-items:flex-start}
+ .order-filter-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .order-filter-tabs button{width:100%;min-width:0;padding:9px 7px;font-size:11px;white-space:normal}
+ .owner-order-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+ .owner-status-label,.owner-status-label select{width:100%}
+ .owner-save-status{width:100%;min-height:48px}
+ .owner-order-top{align-items:flex-start;flex-wrap:wrap}
+ .owner-panel button,.owner-panel .cta{min-height:46px}
+ .owner-food-actions{display:flex;gap:7px;flex-wrap:wrap;width:100%;padding-left:67px}
+ .owner-food-actions button{flex:1;min-width:0}
+}
+@media(max-width:380px){
+ .order-filter-tabs{grid-template-columns:1fr 1fr}
+ .order-filter-tabs button{font-size:10px}
+ .owner-panel{padding:13px}
+ .owner-order-card{padding:13px}
+}
