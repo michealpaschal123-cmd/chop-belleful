@@ -46,3 +46,44 @@ body{background-color:#f1e9e3}
 .narrow,.owner-panel,.owner-stats>div,.order{border-radius:16px}
 input,select,textarea{border-radius:10px;border-color:#dfd0c8}
 @media(max-width:760px){.food{padding:7px;border-radius:13px}.photo{border-radius:9px}}
+
+
+/* Correct brand direction: burgundy canvas with a champagne-gold hero. */
+:root{--green:#4b1024;--green2:#310817;--cream:#f8f0e4;--orange:#b99452;--ink:#fff7ed;--muted:#e0cfc8;--line:#6a3041;--paper:#fffaf3}
+html,body{background:#4b1024!important;color:#fff7ed}
+header{background:#4b1024f2;border-bottom:1px solid #d2b87955}
+header nav a,.actions button{color:#f8e9d2}
+.actions button{border-color:#b99452}
+.actions button:hover{background:#b99452;color:#35101a;border-color:#b99452}
+.actions .cart-action{background:#b99452;color:#35101a;border-color:#b99452}
+.cart-action b{background:#4b1024;color:#fff7ed}
+main{background:#4b1024}
+.hero{background:linear-gradient(115deg,#e6d0a0ed 0%,#d7bd83e8 55%,#c6a96fe0 100%),url('https://lh3.googleusercontent.com/aida/ALJJyrBKWf13K_3kVBwBomeTWirtbMPBixIHtfKJJPd2fLWG5iKrlUR3X6XO_61iMk9Kk_6Xlgh-tKbqLG0lvckBNY2y9M13sma9-3q_KFnrb4EtFoIW6yJfSmwm4-uq_ADVo3S-znC7y7j96BXh5Ag2IcnhXxTmDcv4j1-DiUJnVgfSvHKX84rE1An8VP8X-NR_jXZCd-siGFQxmjRcYtyeCERo9JVQetsvLZT8Rm6u8tRcWRgnOpw') center/cover!important}
+.hero .eyebrow,.hero .eyebrow i{color:#4b1024}
+.hero .eyebrow i{background:#4b1024;box-shadow:0 0 0 5px #4b102425}
+.hero h1{color:#4b1024;text-shadow:none}
+.hero h1 em{color:#7b243b}
+.hero p{color:#4b1024}
+.hero .cta{background:#4b1024;color:#fff7ed!important;box-shadow:0 8px 22px #4b102433}
+.hero .cta:hover{background:#310817}
+.hero-note,.hero-caption{color:#4b1024}
+.hero-stamp{border-color:#4b102477;color:#4b1024}
+.hero-stamp b{color:#7b243b}
+.welcome-strip{border-color:#875366}
+.welcome-strip b,.welcome-strip>a{color:#fff7ed}
+.welcome-strip small{color:#e0cfc8}
+.section-heading h2,.closing-note h2{color:#fff7ed}
+.section-heading h2 em,.closing-note em{color:#d9bd83}
+.menu-count,.eyebrow,.closing-note>span{color:#d9bd83}
+.menu-count small{color:#e0cfc8}
+.chips button{border-color:#b99452;color:#f8e9d2}
+.chips button.active,.chips button:hover{background:#d9bd83;color:#35101a;border-color:#d9bd83}
+.reward{background:#310817;border-color:#b99452}
+.narrow,.owner-panel,.owner-stats>div{background:#fffaf3;color:#35101a}
+.narrow h1,.owner-panel h2,.owner-stats b{color:#4b1024}
+footer{background:#310817;color:#e0cfc8;border-color:#875366}
+footer>span{color:#d9bd83}
+.mobile-dock{background:#310817f5;border-color:#b9945266}
+.mobile-dock a,.mobile-dock button{color:#f8e9d2}
+.mobile-dock a span,.mobile-dock button span{color:#d9bd83}
+@media(max-width:760px){.hero:before{background:linear-gradient(110deg,#e6d0a0e8,#d7bd83b8)!important}.hero h1{color:#4b1024}.hero p,.hero-note,.hero-caption{color:#4b1024}}
