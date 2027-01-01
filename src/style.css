@@ -373,3 +373,12 @@ textarea{min-height:110px;resize:vertical}
 /* Rebuild after refreshing Pages path filters. */
 
 @media(max-width:760px){.mobile-dock .cart-dock{position:relative;color:#f8e9d2;font-weight:800}.mobile-dock .cart-dock span{color:#e9a82d}.mobile-cart-count{position:absolute;top:1px;right:calc(50% - 23px);min-width:16px;height:16px;padding:0 4px;display:inline-flex;align-items:center;justify-content:center;border-radius:20px;background:#e9a82d;color:#4a0908;font-size:9px;line-height:1}}
+
+
+/* Compact owner dashboard section navigation */
+.owner-cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 22px}
+.owner-cta-grid .owner-nav-btn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;padding:14px 18px;text-align:left;font-weight:800;border:1px solid rgba(233,168,45,.38);border-radius:14px}
+.owner-cta-grid .owner-nav-btn.active{background:#e9a82d;color:#4a0908;border-color:#e9a82d}
+.owner-nav-btn span{font-size:.85em;opacity:.8}
+.owner-section[hidden]{display:none!important}
+@media(max-width:480px){.owner-cta-grid{gap:9px}.owner-cta-grid .owner-nav-btn{min-height:54px;padding:12px;font-size:.88rem}}
