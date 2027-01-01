@@ -132,3 +132,58 @@ footer>span{color:#e9a82d}
 .narrow>p{color:#624c46;font-size:13px}
 .narrow button:disabled{opacity:.55;cursor:not-allowed}
 @media(max-width:760px){.narrow{margin:18px auto;padding:24px 19px;border-radius:18px}.narrow form>.cta{min-height:54px}}
+
+
+/* Customer navigation and order actions — consistent Chop Belleful finish */
+main.narrow > #back,
+main.narrow > #myOrders,
+.order button,
+.order-detail-head button,
+#closeOrderDetails,
+main.section > #logout {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:12px 19px;
+  margin:12px 8px 4px 0;
+  border:1px solid #e9a82d;
+  border-radius:12px;
+  background:#4a0908;
+  color:#fff7ed;
+  font:800 13px 'Nunito Sans',sans-serif;
+  letter-spacing:.15px;
+  box-shadow:0 6px 16px #2b05051c;
+  transition:background .2s ease,color .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+main.narrow > #back:hover,
+main.narrow > #myOrders:hover,
+.order button:hover,
+.order-detail-head button:hover,
+#closeOrderDetails:hover,
+main.section > #logout:hover {
+  background:linear-gradient(135deg,#f4dfb3,#e9a82d);
+  color:#4a0908;
+  transform:translateY(-2px);
+  box-shadow:0 9px 20px #2b05052b;
+}
+main.narrow > #back:focus-visible,
+main.narrow > #myOrders:focus-visible,
+.order button:focus-visible,
+.order-detail-head button:focus-visible,
+#closeOrderDetails:focus-visible,
+main.section > #logout:focus-visible {
+  outline:3px solid #e9a82d88;
+  outline-offset:3px;
+}
+.order{background:#fffaf3;color:#2b0505;border:1px solid #e9a82d55;border-radius:16px;padding:20px;box-shadow:0 10px 26px #21030320}
+.order strong{color:#7a241c}
+.order small{color:#725b53}
+.order-detail{background:#fffaf3;color:#2b0505;border:1px solid #e9a82d66;border-radius:18px;padding:22px}
+.order-detail h2,.order-detail h3{color:#4a0908}
+.order-detail p{color:#513c36}
+.order-detail-head button{margin:0}
+@media(max-width:760px){
+ main.narrow > #back,main.narrow > #myOrders,.order button,.order-detail-head button,#closeOrderDetails,main.section > #logout{min-height:44px;padding:11px 15px;font-size:12px}
+ .order{padding:16px}
+}
