@@ -206,3 +206,101 @@ main.section > #logout:focus-visible {
 /* Final mobile hero correction: remove the legacy gold-tinted photo overlay. */
 @media(max-width:760px){.hero:before{content:none!important;display:none!important;background:none!important}}
 .hero{background:#e9a82d!important}
+
+
+/* Mobile-first finishing pass: comfortable layouts and controls on phones. */
+html{width:100%;overflow-x:hidden}
+body{width:100%;overflow-x:hidden}
+img{max-width:100%}
+button,a,input,select,textarea{touch-action:manipulation}
+button{min-height:42px}
+header{min-width:0}
+header .actions{min-width:0}
+header .actions button{white-space:nowrap}
+main{width:100%;min-width:0}
+.grid>*{min-width:0}
+.food-copy>*{min-width:0}
+.food h3,.food p{overflow-wrap:anywhere}
+.narrow{width:min(100% - 28px,560px)}
+.owner-page,.owner-panel,.owner-stats{min-width:0}
+.owner-food-info{min-width:0;overflow-wrap:anywhere}
+.order-detail,.order,.receipt-panel,.bank-details{overflow-wrap:anywhere}
+.order-line{align-items:flex-start}
+.order-line span{min-width:0}
+input,select,textarea{font-size:16px!important}
+textarea{min-height:110px;resize:vertical}
+.cta,.narrow button,.owner-panel button{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:760px){
+  header{height:64px;padding:7px 11px;gap:5px}
+  .logo-image{width:clamp(112px,34vw,138px);max-height:47px}
+  .actions{gap:5px}
+  .actions button{min-height:40px;padding:8px 10px;font-size:11px}
+  .actions .cart-action{padding:5px 7px 5px 10px}
+  main{padding-left:13px;padding-right:13px}
+  .home-page{padding-top:9px}
+  .hero{min-height:clamp(440px,118vw,560px);padding:28px 19px 58px;border-radius:14px 14px 27px 14px}
+  .hero-copy{width:100%;max-width:100%}
+  .hero h1{font-size:clamp(45px,12.5vw,66px);line-height:1.02;overflow-wrap:normal}
+  .hero p{max-width:29ch;font-size:14px;line-height:1.65}
+  .hero-stamp{width:68px;height:68px;right:13px;top:13px}
+  .hero-caption{left:17px;right:17px;gap:12px;font-size:7px}
+  .welcome-strip{gap:10px}
+  .welcome-strip>a{max-width:105px}
+  .section-heading{align-items:flex-start}
+  .section-heading h1,.menu-page .section-heading h1,.rewards-page .section-heading h1{font-size:clamp(38px,10vw,58px);overflow-wrap:anywhere}
+  .section-heading>div{min-width:0}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .food{min-width:0;padding:7px}
+  .photo{height:clamp(132px,42vw,205px)}
+  .food-copy{min-width:0}
+  .food h3{font-size:clamp(14px,3.8vw,17px)}
+  .food p{font-size:10px}
+  .food-price{font-size:12px}
+  .add{width:40px;height:40px}
+  .chips{max-width:100%;overscroll-behavior-x:contain}
+  .reward-feature{align-items:center}
+  .reward-steps article{min-height:unset}
+  .narrow{margin:14px auto;padding:20px 16px;width:100%;max-width:560px}
+  .narrow h1{font-size:clamp(29px,8vw,40px)}
+  .narrow label{font-size:13px}
+  .narrow input,.narrow select,.narrow textarea{min-height:50px;padding:13px 14px}
+  .narrow form>.cta,.narrow>.cta{width:100%;min-height:52px}
+  .owner-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .owner-stats>div{padding:14px}
+  .owner-stats b{font-size:24px;overflow-wrap:anywhere}
+  .owner-panel{padding:16px}
+  .owner-form-grid{grid-template-columns:minmax(0,1fr);gap:0}
+  .owner-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .owner-buttons button{width:100%;margin:0}
+  .owner-food{gap:9px;flex-wrap:wrap}
+  .owner-thumb{width:58px;height:58px;flex:0 0 58px}
+  .owner-food-info{flex:1 1 calc(100% - 75px)}
+  .owner-food>button{margin-left:auto}
+  .order-detail{padding:15px}
+  .order-detail-head{align-items:flex-start;flex-wrap:wrap}
+  .order-line{font-size:13px}
+  .payment-account{font-size:clamp(15px,4vw,18px);letter-spacing:.5px}
+  .mobile-dock{left:7px;right:7px;bottom:max(7px,env(safe-area-inset-bottom));height:62px;padding:5px 4px}
+  .mobile-dock a,.mobile-dock button{min-height:48px;font-size:10px}
+  main{padding-bottom:90px}
+  footer{padding-bottom:100px}
+}
+@media(max-width:390px){
+  .grid{grid-template-columns:1fr;gap:13px}
+  .photo{height:clamp(205px,66vw,270px)}
+  .food-copy{display:flex;align-items:flex-start}
+  .food h3{font-size:17px}
+  .food p{font-size:11px}
+  .food-price{font-size:13px}
+  .hero{min-height:455px}
+  .hero-stamp{width:58px;height:58px}
+  .hero-stamp b{font-size:20px}
+  .welcome-strip{align-items:center}
+  .welcome-strip>a{max-width:90px;font-size:9px}
+  .owner-buttons{grid-template-columns:1fr}
+  .loyalty-stamps{gap:5px}
+  .loyalty-stamp{width:clamp(36px,10vw,44px);height:clamp(36px,10vw,44px)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
