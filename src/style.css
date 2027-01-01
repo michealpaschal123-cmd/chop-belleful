@@ -304,3 +304,23 @@ textarea{min-height:110px;resize:vertical}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Customer database */
+.customer-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:18px}
+.customer-heading h2{margin:6px 0}.customer-heading p{margin:0;color:var(--muted,#766b63)}
+.customer-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:16px 0}
+.customer-tools input{width:min(100%,440px);min-height:46px;padding:12px 15px;border:1px solid rgba(74,9,8,.2);border-radius:12px;background:#fffdf7;color:#4a0908}
+.customer-tools span{font-size:.86rem;color:var(--muted,#766b63);white-space:nowrap}
+.customer-list{display:grid;gap:10px}
+.customer-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(150px,.9fr) minmax(150px,.8fr);gap:16px;align-items:center;padding:16px;border:1px solid rgba(74,9,8,.11);border-radius:14px;background:#fffdf7}
+.customer-row[hidden]{display:none}
+.customer-main,.customer-activity,.customer-preference{display:grid;gap:5px;min-width:0}
+.customer-main b,.customer-activity b{color:#4a0908}
+.customer-main span,.customer-activity span,.customer-activity small{font-size:.86rem;color:#756961;overflow-wrap:anywhere}
+.customer-preference{justify-items:start}
+.customer-preference>span{font-size:.78rem;font-weight:800}
+.customer-preference .opted-out{color:#a12e25}.customer-preference .opted-in{color:#766b63}
+.customer-pref-btn{border:1px solid rgba(74,9,8,.22);border-radius:999px;padding:8px 12px;background:#f7eddb;color:#4a0908;font-size:.8rem;font-weight:800}
+.customer-privacy-note{margin:18px 0 0;color:#756961;font-size:.82rem}
+@media(max-width:760px){.customer-heading{align-items:flex-start;flex-direction:column}.customer-heading .cta{width:100%;justify-content:center}.customer-tools{align-items:stretch;flex-direction:column}.customer-tools input{width:100%}.customer-row{grid-template-columns:1fr;gap:12px}.customer-preference{padding-top:10px;border-top:1px solid rgba(74,9,8,.1)}}
