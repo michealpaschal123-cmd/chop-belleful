@@ -73,3 +73,5 @@ async function boot(){try{const {data}=await supabase.auth.getSession();user=dat
 // Cloudflare Pages production build trigger.
 
 // Build trigger after Cloudflare Pages path filter correction.
+
+// Trigger production build for the premium Chop Belleful visual refresh.
