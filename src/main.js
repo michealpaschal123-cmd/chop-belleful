@@ -78,3 +78,5 @@ async function boot(){try{const {data}=await supabase.auth.getSession();user=dat
 // Trigger production build for the premium Chop Belleful visual refresh.
 
 // Trigger production deployment for the burgundy and champagne-gold theme.
+
+// Trigger build for updated brand typography.
