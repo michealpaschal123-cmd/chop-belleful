@@ -324,3 +324,5 @@ textarea{min-height:110px;resize:vertical}
 .customer-pref-btn{border:1px solid rgba(74,9,8,.22);border-radius:999px;padding:8px 12px;background:#f7eddb;color:#4a0908;font-size:.8rem;font-weight:800}
 .customer-privacy-note{margin:18px 0 0;color:#756961;font-size:.82rem}
 @media(max-width:760px){.customer-heading{align-items:flex-start;flex-direction:column}.customer-heading .cta{width:100%;justify-content:center}.customer-tools{align-items:stretch;flex-direction:column}.customer-tools input{width:100%}.customer-row{grid-template-columns:1fr;gap:12px}.customer-preference{padding-top:10px;border-top:1px solid rgba(74,9,8,.1)}}
+
+@media(max-width:760px){.mobile-dock:has(.owner-dock){justify-content:space-between;gap:0;padding-left:3px;padding-right:3px}.mobile-dock .owner-dock{display:flex;flex:1;min-width:0;color:#f8e9d2;font-weight:800}.mobile-dock .owner-dock span{color:#e9a82d}.mobile-dock:has(.owner-dock) a,.mobile-dock:has(.owner-dock) button{font-size:9px}.mobile-dock:has(.owner-dock) a span,.mobile-dock:has(.owner-dock) button span{font-size:18px}}
