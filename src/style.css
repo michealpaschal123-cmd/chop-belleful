@@ -189,7 +189,7 @@ main.section > #logout:focus-visible {
 }
 
 /* Champagne-gold hero banner: match the Chop Belleful logo */
-.hero{background:linear-gradient(125deg,#fff0ad 0%,#f4d47b 38%,#e9a82d 72%,#d99520 100%)!important;box-shadow:0 24px 70px #4a09081a}
+.hero{background:linear-gradient(125deg,#e9a82d 0%,#e9a82d 100%)!important;box-shadow:0 24px 70px #4a09081a}
 .hero .eyebrow{color:#4a0908!important}
 .hero .eyebrow i{background:#4a0908!important;box-shadow:0 0 0 5px #4a09081c!important}
 .hero h1{color:#4a0908!important;text-shadow:none!important}
