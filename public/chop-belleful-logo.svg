@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-labelledby="title desc">
+<title id="title">Chop Belleful Kitchen logo</title><desc id="desc">A chef's hat above crossed spoon and fork beside the Chop Belleful name in gold and cream.</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ad"/><stop offset=".45" stop-color="#e9a82d"/><stop offset="1" stop-color="#a85b0a"/></linearGradient><linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf4"/><stop offset="1" stop-color="#e7ddc8"/></linearGradient></defs>
+<rect x="4" y="4" width="712" height="242" rx="28" fill="#4a0908" stroke="url(#gold)" stroke-width="5"/>
+<g transform="translate(30 18)">
+<path d="M50 92C26 90 16 72 24 54c5-12 18-18 31-16C53 17 68 5 86 8c18 2 29 16 29 32 17-7 36 4 39 21 4 17-8 30-27 31H50Z" fill="url(#cream)" stroke="url(#gold)" stroke-width="5"/>
+<path d="M49 92h79v18H49z" fill="url(#cream)" stroke="url(#gold)" stroke-width="4"/>
+<g fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M31 139L145 215"/><path d="M142 139L35 215"/>
+</g>
+<path d="M20 131c-9-16 1-29 15-31 13-2 23 9 18 22-5 12-20 18-33 9Z" fill="url(#gold)" stroke="#7a3a08" stroke-width="3"/>
+<path d="M147 127l-10-13m20 17-8-18m20 24-5-19m-17 23 31-27c8-7 18 3 11 11l-33 29" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="235" y="116" fill="url(#cream)" font-family="Georgia,serif" font-size="67" font-weight="bold">Chop</text>
+<text x="235" y="181" fill="url(#gold)" font-family="Georgia,serif" font-size="66" font-style="italic" font-weight="bold">Belleful</text>
+<path d="M240 194Q430 218 665 192" fill="none" stroke="url(#gold)" stroke-width="4"/>
+<text x="240" y="226" fill="#fff2df" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">GOOD FOOD. GREAT MOOD.</text>
+</svg>
