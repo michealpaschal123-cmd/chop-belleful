@@ -87,3 +87,31 @@ footer>span{color:#e9a82d}
 .mobile-dock a,.mobile-dock button{color:#f8e9d2}
 .mobile-dock a span,.mobile-dock button span{color:#e9a82d}
 @media(max-width:760px){.hero:before{background:linear-gradient(110deg,#f2dfb5e8,#e9d5a3b8)!important}.hero h1{color:#4a0908}.hero p,.hero-note,.hero-caption{color:#4a0908}}
+
+
+/* Dedicated page navigation and page layouts */
+.desktop-nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px)}
+.desktop-nav a{color:#f8e9d2;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.02em;transition:color .2s ease}
+.desktop-nav a:hover{color:#e9a82d}
+.menu-page,.rewards-page{min-height:72vh;padding-top:clamp(42px,7vw,86px);padding-bottom:110px}
+.menu-page .section-heading,.rewards-page .section-heading{margin-bottom:34px}
+.menu-page .section-heading h1,.rewards-page .section-heading h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:12px 0}
+.menu-page .section-heading p,.rewards-page .section-heading p{color:#e0cfc8;max-width:560px}
+.menu-page .chips{margin-bottom:30px}
+.rewards-page .loyalty-card{max-width:780px;margin:28px 0 46px}
+.reward-how{margin-top:48px}
+.reward-how>h2{color:#fff7ed;font-size:clamp(30px,4vw,44px)}
+.reward-how>h2 em{color:#e9a82d}
+.reward-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.reward-steps article{background:#fffaf3;color:#2b0505;border-radius:18px;padding:24px;min-height:170px}
+.reward-steps article>b{color:#9b641b;font-size:13px;letter-spacing:.12em}
+.reward-steps h3{margin:20px 0 8px;color:#4a0908}
+.reward-steps p{margin:0;line-height:1.6;color:#624c46}
+.home-menu-preview{padding:clamp(42px,7vw,86px) 0}
+.home-menu-preview .grid{margin:26px 0}
+.home-menu-preview>.cta{display:inline-flex;margin-top:12px}
+.mobile-dock{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mobile-dock a,.mobile-dock button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;text-decoration:none;background:none;border:0;font:inherit}
+.mobile-dock a span,.mobile-dock button span{font-size:20px;line-height:1.1}
+.mobile-dock a,.mobile-dock button{font-size:11px}
+@media(max-width:760px){.desktop-nav{display:none}.reward-steps{grid-template-columns:1fr}.menu-page,.rewards-page{padding-left:18px;padding-right:18px}.home-menu-preview{padding-left:18px;padding-right:18px}.home-menu-preview .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
