@@ -405,3 +405,14 @@ textarea{min-height:110px;resize:vertical}
 .cart-summary .cta{display:block;width:100%;min-height:52px;margin:12px 0}
 .cart-summary>button:not(.cta){display:block;width:100%;min-height:44px;border:0;background:transparent;color:#4a0908;font-weight:800}
 @media(max-width:560px){.cart-line{grid-template-columns:66px minmax(0,1fr);gap:11px;padding:11px}.cart-line-photo{width:66px;height:66px}.cart-line>strong{grid-column:2;justify-self:start}.cart-line-info h3{font-size:14px}.cart-summary{margin-left:0}.cart-page{padding-bottom:95px}}
+
+
+/* Three-stage owner order workflow: New → Pending → Completed */
+.owner-orders-panel .order-filter-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.owner-orders-panel .order-filter-tabs button{min-width:0;min-height:52px;font-size:14px}
+.owner-orders-panel .owner-order-card{display:grid;gap:11px;padding:18px 20px;border:1px solid #e9a82d55;border-radius:16px;background:#fffaf3;color:#2b0505;box-shadow:0 8px 22px #21030316}
+.owner-orders-panel .owner-order-card[hidden]{display:none!important}
+.owner-orders-panel .owner-order-card>small{margin:0;color:#756961}
+.owner-orders-panel .owner-order-card>.owner-save-status{width:100%;min-height:48px;margin:4px 0 0}
+.owner-orders-panel .owner-save-status[hidden]{display:none!important}
+@media(max-width:560px){.owner-orders-panel .order-filter-tabs button{font-size:12px;padding:8px 5px}.owner-orders-panel .owner-order-card{padding:15px}}
