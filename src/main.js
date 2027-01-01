@@ -80,3 +80,5 @@ async function boot(){try{const {data}=await supabase.auth.getSession();user=dat
 // Trigger production deployment for the burgundy and champagne-gold theme.
 
 // Trigger build for updated brand typography.
+
+// Rebuild for warmer restaurant surfaces and Nunito Sans typography.
