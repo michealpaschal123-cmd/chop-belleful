@@ -115,3 +115,20 @@ footer>span{color:#e9a82d}
 .mobile-dock a span,.mobile-dock button span{font-size:20px;line-height:1.1}
 .mobile-dock a,.mobile-dock button{font-size:11px}
 @media(max-width:760px){.desktop-nav{display:none}.reward-steps{grid-template-columns:1fr}.menu-page,.rewards-page{padding-left:18px;padding-right:18px}.home-menu-preview{padding-left:18px;padding-right:18px}.home-menu-preview .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Auth and account actions: match the Chop Belleful brand, not browser defaults. */
+.narrow{background:#fffaf3!important;color:#2b0505;border:1px solid #e9a82d55;box-shadow:0 18px 50px #21030335}
+.narrow>small{color:#a56b19;letter-spacing:2.2px}
+.narrow h1{color:#4a0908!important;font-weight:850;letter-spacing:-1.2px}
+.narrow label{color:#4a0908;font-weight:800}
+.narrow input,.narrow select,.narrow textarea{background:#fffdf8;color:#2b0505;border:1px solid #d9c4b5;border-radius:12px;padding:15px 16px;min-height:50px}
+.narrow input:focus,.narrow select:focus,.narrow textarea:focus{outline:3px solid #e9a82d55;border-color:#a56b19}
+.narrow form>.cta{width:100%;min-height:52px;margin-top:18px;border-radius:12px;background:linear-gradient(135deg,#4a0908,#6a1712);color:#fff8ed!important;border:1px solid #e9a82d;padding:15px 20px;font-size:14px;font-weight:900;letter-spacing:.2px;box-shadow:0 8px 20px #4a09082b}
+.narrow form>.cta:hover{background:#2b0505;transform:translateY(-1px);box-shadow:0 11px 24px #4a090844}
+.narrow #switch{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 17px;border:1px solid #b9893e;border-radius:11px;background:#f6ead4;color:#4a0908;font-weight:850;font-size:13px}
+.narrow #switch:hover{background:#e9a82d;border-color:#e9a82d;color:#2b0505}
+.narrow #msg{color:#9b251e;font-size:13px;font-weight:700}
+.narrow>p{color:#624c46;font-size:13px}
+.narrow button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:760px){.narrow{margin:18px auto;padding:24px 19px;border-radius:18px}.narrow form>.cta{min-height:54px}}
