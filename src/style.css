@@ -201,3 +201,8 @@ main.section > #logout:focus-visible {
 .hero-stamp{border-color:#4a090875!important;color:#4a0908!important}
 .hero-stamp b{color:#7a2115!important}
 .hero-caption{color:#4a0908b8!important}
+
+
+/* Final mobile hero correction: remove the legacy gold-tinted photo overlay. */
+@media(max-width:760px){.hero:before{content:none!important;display:none!important;background:none!important}}
+.hero{background:#e9a82d!important}
