@@ -384,3 +384,24 @@ textarea{min-height:110px;resize:vertical}
 @media(max-width:480px){.owner-cta-grid{gap:9px}.owner-cta-grid .owner-nav-btn{min-height:54px;padding:12px;font-size:.88rem}}
 
 .narrow #forgotPassword{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 14px;border:1px solid #b9893e;border-radius:10px;background:#fff8ed;color:#4a0908;font-weight:850;font-size:13px}.narrow #forgotPassword:hover{background:#e9a82d;color:#2b0505}
+
+
+/* Customer cart and checkout actions */
+.cart-lines{display:grid;gap:12px;margin:22px 0}
+.cart-line{display:grid;grid-template-columns:88px minmax(0,1fr) auto;align-items:center;gap:15px;padding:14px;border:1px solid rgba(233,168,45,.28);border-radius:16px;background:#fff9ef;color:#4a0908}
+.cart-line-photo{width:88px;height:88px;display:grid;place-items:center;overflow:hidden;border-radius:12px;background:#eee2ce;font-size:28px}
+.cart-line-photo img{width:100%;height:100%;object-fit:cover}
+.cart-line-info{min-width:0}
+.cart-line-info h3{margin:0 0 5px;font-size:16px}
+.cart-line-info>b{font-size:13px;color:#80613b}
+.cart-line>strong{white-space:nowrap}
+.cart-quantity{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+.cart-quantity button{min-width:32px;min-height:32px;border:1px solid #b98a43;border-radius:8px;background:#fff;color:#4a0908;font-weight:900}
+.cart-quantity span{min-width:18px;text-align:center;font-weight:900}
+.cart-quantity .cart-remove{min-width:auto;padding:0 10px;border-color:#c9b7a0;color:#8c3028;font-size:12px}
+.cart-summary{max-width:520px;margin:22px 0 30px auto;padding:20px;border:1px solid rgba(233,168,45,.38);border-radius:16px;background:#fff9ef;color:#4a0908}
+.cart-summary p{display:flex;justify-content:space-between;gap:15px;font-size:17px}
+.cart-summary small{display:block;margin:0 0 15px;color:#786957}
+.cart-summary .cta{display:block;width:100%;min-height:52px;margin:12px 0}
+.cart-summary>button:not(.cta){display:block;width:100%;min-height:44px;border:0;background:transparent;color:#4a0908;font-weight:800}
+@media(max-width:560px){.cart-line{grid-template-columns:66px minmax(0,1fr);gap:11px;padding:11px}.cart-line-photo{width:66px;height:66px}.cart-line>strong{grid-column:2;justify-self:start}.cart-line-info h3{font-size:14px}.cart-summary{margin-left:0}.cart-page{padding-bottom:95px}}
